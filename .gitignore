@@ -1,0 +1,32 @@
+# Datasets (large, read-only)
+datasets/
+data/
+
+# Checkpoints and snapshots
+snapshots/
+checkpoints/
+*.pth
+*.pt
+
+# Logs and temp
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+*.swo
+
+# Analysis outputs (can regenerate)
+results/
+output/
+*.csv
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
